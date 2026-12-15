@@ -50,8 +50,8 @@ java -cp out org.example.OOPAssignment.SmartDoorLock
 ```
 
 ## Contoh Hasil Pengujian
-![ECommerceNotification](screenshots/ecommerce.jpg)
-![EPayrollandMSystem](screenshots/payroll.jpg)
-![EVChargingStation](screenshots/evcharging.jpg)
-![PaymentGateway](screenshots/payment.jpg)
-![SmartDoorLock](screenshots/doorlock.jpg)
+![ECommerceNotification](screenshots/hasilecommerce.png)
+![EPayrollandMSystem](screenshots/hasilpayroll.png)
+![EVChargingStation](screenshots/hasilevcharging.png)
+![PaymentGateway](screenshots/hasilpayment.png)
+![SmartDoorLock](screenshots/hasildoorlock.png)
